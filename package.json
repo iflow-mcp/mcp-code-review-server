@@ -1,8 +1,7 @@
 {
-  "name": "code-review-server",
+  "name": "@iflow-mcp/code-review-server",
   "version": "0.1.0",
   "description": "A custom MCP server to perform code reviews",
-  "private": true,
   "type": "module",
   "bin": {
     "code-review-server": "./build/index.js"
